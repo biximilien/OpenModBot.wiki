@@ -4,12 +4,12 @@ Welcome to the OpenModBot wiki. This wiki contains operator and contributor docu
 
 ## Start Here
 
-- [Getting Started](Getting-Started.md)
-- [Configuration](Configuration.md)
-- [Moderation Commands](Moderation-Commands.md)
-- [Plugins](Plugins.md)
-- [Operations](Operations.md)
-- [Development](Development.md)
+- [Getting Started](Getting-Started)
+- [Configuration](Configuration)
+- [Moderation Commands](Moderation-Commands)
+- [Plugins](Plugins)
+- [Operations](Operations)
+- [Development](Development)
 
 ## Repository Docs
 
